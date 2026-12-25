@@ -1,0 +1,10 @@
+{
+  "name": "SIS Predictivo Comedor VDL",
+  "short_name": "Comedor VDL",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f4e78",
+  "icons": []
+}

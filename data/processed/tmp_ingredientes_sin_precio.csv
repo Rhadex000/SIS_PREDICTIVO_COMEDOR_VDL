@@ -1,0 +1,8 @@
+ingrediente_id,nombre,rubro,unidad_base
+ING_ANCHOVETA_CONSERVA,Anchoveta en conserva,ESTANDAR,lata
+ING_ARROZ,Arroz,ESTANDAR,kg
+ING_CABALLA_CONSERVA,Caballa en conserva,ESTANDAR,lata
+ING_FREJOL,Frejol,ESTANDAR,kg
+ING_LENTEJA,Lenteja,ESTANDAR,kg
+ING_REPOLLO,Repollo,VERDURA,kg
+ING_TRIGO,Trigo,ESTANDAR,kg

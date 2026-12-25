@@ -1,0 +1,10 @@
+{
+  "archivo": "data\\raw\\Plantilla_digitalizacion_comedor_v4.xlsx",
+  "n_hist_validas": 60,
+  "errores_count": 0,
+  "warnings_count": 1,
+  "errores": [],
+  "warnings": [
+    "7 ingredientes no tienen precio calculado en 'compras'."
+  ]
+}
